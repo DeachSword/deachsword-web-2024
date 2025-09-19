@@ -1,0 +1,21 @@
+Flask>=2.1.0
+requests
+httpx[http2]
+msgpack==1.0.3
+pymysql
+pillow==9.4.0
+line-bot-sdk
+u-msgpack-python
+pycryptodome==3.9.8
+cryptography
+lz4
+msgpack_lz4block==0.2.6
+redis
+flask-caching
+boto3
+UnityPy
+# gunicorn
+# gevent
+waitress
+
+git+https://github.com/summertriangle-dev/acb.py.git@v1.2.4
