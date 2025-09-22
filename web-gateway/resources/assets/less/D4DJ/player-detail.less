@@ -1,0 +1,30 @@
+.player-detail {
+
+    &--d4-player-info {
+        .default-gutter-v2(-10px);
+        padding-top: 10px;
+        padding-bottom: $padding-top;
+        min-height: 240px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+        
+        @media @desktop {
+          flex-direction: row;
+        }
+
+        &__item {
+            margin: 10px;
+            flex: 1;
+            position: relative;
+
+            @media @desktop {
+              flex: none;
+            }
+        }
+    }
+}

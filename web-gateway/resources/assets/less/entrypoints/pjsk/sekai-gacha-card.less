@@ -1,0 +1,28 @@
+
+.SekaiGachaCard {
+    @apply relative flex flex-col break-words border border-com-500/60 bg-com-800 rounded w-full h-full;
+
+    .SekaiTitle {
+        @apply w-full p-2 flex justify-between border-b border-com-500/40 gap-2;
+    }
+
+    .SekaiGachaBody {
+        @apply flex flex-row justify-between flex-wrap flex-grow p-2;
+
+        .SekaiCover {
+            @apply flex justify-center md:justify-start m-auto;
+        }
+
+        .SekaiInfo {
+            @apply flex flex-col gap-1 text-sm flex-grow xl:w-full justify-end;
+
+            .SekaiTags, .SekaiDiffs, .SekaiRCTime {
+                @apply flex flex-row gap-1 w-full justify-end flex-wrap;
+
+                &__Group {
+                    @apply flex flex-row gap-1 w-full justify-end;
+                }
+            }
+        }
+    }
+}

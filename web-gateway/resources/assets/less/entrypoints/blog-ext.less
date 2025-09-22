@@ -1,0 +1,137 @@
+@import 'blog/common.less';
+
+.blog_css(){
+    p {
+        @apply mb-4;
+    }
+
+    pre {
+        @apply text-com-950;
+    }
+
+    blockquote {
+        @apply not-italic bg-com-800/50 px-6 border-solid border-0 border-l-4 border-com-300/75;
+
+        font-family: Georgia,Times,times new roman,serif;
+    }
+
+    a {
+        @apply underline text-com-200/50 decoration-com-500 px-2 break-all; 
+    }
+
+    h3 {
+        @apply mt-8 mb-4;
+    }
+
+    iframe {
+        max-width: 640px;
+        min-height: 360px;
+    }
+}
+
+& @{BLOGDIV} {
+
+    .DSBlogIdx {
+        // 首頁
+
+        .DSBlogPost {
+            @apply flex flex-col items-center md:items-stretch bg-com-700/50 border border-com-500/50 rounded-lg shadow md:flex-row hover:bg-com-700 no-underline;
+
+            .DSPostCover {
+                @apply flex md:basis-2/5;
+
+                img {
+                    @apply object-cover w-full rounded-t-lg md:rounded-none md:rounded-s-lg;
+                }
+            }
+
+            .DSPostContent {
+                @apply flex flex-col justify-between p-4 leading-normal basis-3/5 break-all;
+
+                .DSPostTitlePr {
+                    @apply mb-2 text-2xl font-bold tracking-tight;
+                }
+
+                .DSPostDescPr {
+                    @apply mb-3 font-normal text-com-200/50;
+                }
+            }
+        }
+
+        &.DSBlogUpdateLogsSc {
+
+            .DSBlogUpdateLogLs{
+                @apply max-h-80 overflow-y-auto;
+            }
+
+            .DSBlogUpdateLogLd{
+                @apply text-right;
+            }
+        }
+    }
+
+    .DSBlogPostIdx {
+        // 文章
+
+        hr {
+            @apply my-6;
+        }
+
+        .DSBlogContentHeader {
+            @apply py-11 md:py-14 lg:py-16 border-b mb-10 md:mb-16 lg:mb-20 break-all;
+
+            .DSBlogPostTitle {
+                @apply font-bold pr-20 text-3xl md:text-5xl;
+            }
+
+            .DSBlogPostDetail {
+                @apply flex items-center justify-between mt-6;
+
+                .DSBlogContentCreatedTime {
+                    @apply text-sm md:text-lg font-normal;
+                }
+            }
+        }
+
+        .DSBlogContent {
+            @apply w-full md:max-w-screen-md mx-auto;
+
+            .blog_css()
+        }
+    }
+
+    .DSBlogBackRoomPostIdx {
+        // 後房 首頁
+        @apply relative overflow-x-auto shadow-md sm:rounded-lg;
+
+        table {
+            @apply w-full text-sm text-left rtl:text-right;
+
+            thead {
+                @apply text-xs uppercase bg-cyan-700;
+
+                th{
+                    @apply px-6 py-2;
+                }
+            }
+
+            tbody {
+                @apply divide-y divide-cyan-600/50;
+                tr{
+                    @apply odd:bg-cyan-800/50 even:bg-cyan-800/75;
+
+                    th{
+                        @apply px-6 py-2 font-medium whitespace-nowrap;
+                    }
+                    td{
+                        @apply px-6 py-2;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.jodit__preview-box.jodit-context, .jodit-dialog__panel {
+    .blog_css()
+}

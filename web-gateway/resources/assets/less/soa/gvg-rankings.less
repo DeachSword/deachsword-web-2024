@@ -1,0 +1,80 @@
+&gvg-rankings {
+
+    &--mb-pas {
+        display: grid;
+        grid-gap: 7px;
+
+        @media @desktop {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        padding: 45px 0;
+    }
+
+    &--mb-pa {
+        .default-box-shadow();
+        .default-border-radius();
+
+        min-height: 54px;
+        padding: 18px;
+
+        background: @ds-colour-sin4;
+        position: relative;
+        text-align: center;
+        color: @ds-colour-sin9;
+        
+        &[data-gvg-winner="0"] {
+            background: @ds-colour-sin6;
+        }
+
+
+        &--full {
+            @media @desktop {
+                grid-column: 1 / span 2;
+            }
+        }
+
+
+        &-b {
+            border-radius: 4px 0 0 4px;
+            height: 100%;
+            background: @ds-colour-sin6;
+            position: absolute;
+            top: 0;
+            left: 0;
+        
+            [data-gvg-winner="0"] & {
+                background: @ds-colour-sin4;
+            }
+        }
+
+
+        &-d {
+            .default-border-radius();
+
+            height: 100%;
+            width: 100%;
+            background: @ds-colour-sin8;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+
+        &-t {
+            position: relative;
+
+            [data-gvg-winner="0"] & div:nth-child(odd) {
+                color: @ds-colour-sin8;
+            }
+
+            [data-gvg-winner="1"] & div:nth-child(even) {
+                color: @ds-colour-sin8;
+            }
+        }
+
+        &-td {
+            color: @ds-colour-sin2;
+        }
+    }
+}

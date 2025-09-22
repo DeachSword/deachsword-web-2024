@@ -1,0 +1,2 @@
+
+interface EnsembleCommon extends Common {}

@@ -1,0 +1,169 @@
+@import 'd4dj/vars.less';
+
+& @{D4DIV} {
+
+    .D4Music {
+        @apply flex p-2 hover:bg-com-900 items-center;
+        
+        .D4MusicCover {
+            @apply w-16 h-16 bg-cover bg-center;
+
+            >img {
+                @apply rounded-md w-full h-full;
+            }
+        }
+
+        .D4MusicInfo {
+            @apply grow ml-2 overflow-hidden flex flex-col;
+
+            .D4MusicTitle {
+                @apply text-lg truncate;
+            }
+
+            .D4MusicArt {
+                @apply text-xs truncate;
+            }
+
+            .D4MusicComposer {
+                @apply text-xs truncate;
+            }
+
+            .D4MusicRcDate {
+                @apply text-com-500 font-bold justify-end grow whitespace-nowrap;
+            }
+
+            .D4MusicClearCount {
+                @apply text-teal-300 font-bold grow flex justify-end items-center;
+
+                .fas {
+                    @apply text-xs h-auto w-auto;
+                }
+
+                >:last-child {
+                    @apply ms-1;
+                }
+            }
+
+            >:last-child, >:first-child {
+                @apply flex text-end;
+            }
+        }
+
+        .music-div-container {
+            @apply rounded-md;
+        }
+
+        a {
+            @apply w-full inline-grid no-underline;
+        }
+    }
+
+    .D4ClearCountGroup {
+        @apply grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4;
+
+        .D4ClearCountContent {
+            @apply px-2 flex-1 overflow-hidden;
+
+            .D4ClearCountTitle {
+                @apply text-center;
+                
+                >span {
+                    @apply my-2 py-1 rounded-full w-2/3 text-sm inline-block leading-4 tracking-wide font-bold uppercase;
+                    
+                    &.D4Expert {
+                        background-color: @D4ExpertColor;
+                    }
+
+                    &.D4Hard {
+                        background-color: @D4HardColor;
+                    }
+
+                    &.D4Normal {
+                        background-color: @D4NormalColor;
+                    }
+
+                    &.D4Easy {
+                        background-color: @D4EasyColor;
+                    }
+                }
+            }
+
+            .D4ClearCountList {
+                @apply flex flex-col;
+
+                .D4Music {
+                    @apply [&:nth-child(n+4)]:hidden md:[&:nth-child(n+4)]:flex md:[&:nth-child(n+6)]:hidden xl:[&:nth-child(n+6)]:flex;
+                }
+            }
+        }
+    }
+
+    .D4MusicList {
+        @apply !h-[28rem] w-full;
+
+        .D4Difficultys {
+            @apply flex gap-2;
+
+            .MuiChip-root {
+                @apply flex-grow;
+
+                &.D4DiffLv1 {
+                    background-color: @D4EasyColor;
+                }
+
+                &.D4DiffLv2 {
+                    background-color: @D4NormalColor;
+                }
+
+                &.D4DiffLv3 {
+                    background-color: @D4HardColor;
+                }
+
+                &.D4DiffLv4 {
+                    background-color: @D4ExpertColor;
+                }
+            }
+        }
+
+        table {
+
+            thead {
+                tr {
+                    @apply bg-com-600;
+
+                    th {
+                        &.D4TableHeadKey
+                        {
+                            @apply w-96;
+                        }
+
+                        &.D4TableHeadVal
+                        {
+                            @apply w-16;
+
+                            &.diffs, &.note_count {
+                                @apply w-80;
+                            }
+
+                            &.category {
+                                @apply w-40;
+                            }
+                        }
+                    }
+                }
+            }
+
+            tbody {
+                tr {
+                    @apply bg-com-800 hover:bg-com-900 hover:ring ring-inset ring-com-600;
+                }
+            }
+        }
+
+    }
+
+    .MuiPaper-elevation {
+        @apply bg-transparent;
+    }
+
+}

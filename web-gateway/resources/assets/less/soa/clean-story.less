@@ -1,0 +1,65 @@
+@icon-h: 88px;
+@icon-w: 88px;
+&clean-story {
+
+    &--bubble {
+        position: relative;
+        width: @icon-w;
+        height: @icon-h;
+
+        &--header {
+            position: absolute;
+            width: @icon-w;
+            height: @icon-h;
+
+            &-overlay {
+                position: absolute;
+                width: @icon-w;
+                height: @icon-h;
+                right: 0;
+            }
+        }
+
+        &--chara {
+            position: relative;
+            width: @icon-w;
+            height: @icon-h;
+            -webkit-mask-image: ~"url(\"/db/sinoalice/jp/images/ab/_/CommonSpeechIconLeft000Image.png?v4\")";
+            mask-image: ~"url(\"/db/sinoalice/jp/images/ab/_/CommonSpeechIconLeft000Image.png?v4\")";
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+            -webkit-mask-repeat: round;
+        }
+
+        &--body {
+            position: relative;
+            width: 100%;
+            height: @icon-h;
+
+            &-img {
+                position: absolute;
+                width: 100%;
+                height: @icon-h;
+                right: 0;
+            }
+
+            &-txt {
+                position: absolute;
+                font-size: 0.8rem;
+                top: 19%;
+                left: 16%;
+                width: 77%;
+                line-height: 180%;
+                overflow-y: auto;
+                height: 55%;
+                font-weight: bold;
+            }
+        }
+
+        &--voice {
+            position: relative;
+            width: 100%;
+            height: @icon-h;
+        }
+    }
+}

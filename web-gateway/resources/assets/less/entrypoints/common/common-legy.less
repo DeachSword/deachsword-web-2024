@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    img {
+        @apply w-full max-w-none;
+    }
+
+    h1 {
+        @apply text-3xl;
+    }
+
+    h2 {
+        @apply text-2xl;
+    }
+
+    h3 {
+        @apply text-xl;
+    }
+    
+    *::-webkit-scrollbar {
+        @apply w-2 h-2;
+    }
+    
+    *::-webkit-scrollbar-button {
+        display: none;
+    }
+    
+    *::-webkit-scrollbar-track-piece {
+        background-color: transparent;
+    }
+    
+    *::-webkit-scrollbar-thumb {
+        @apply bg-com-200 rounded;
+    }
+    
+    *::-webkit-scrollbar-track {
+        box-shadow: transparent;
+    }
+}

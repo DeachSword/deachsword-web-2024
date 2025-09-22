@@ -1,0 +1,43 @@
+@layer base {
+    :root{
+        /*--ds-colour-b0: 217, 50%, 97%;
+        --ds-colour-b1: 219, 46%, 93%;
+        --ds-colour-b2: 219, 48%, 87%;
+        --ds-colour-b3: 217, 47%, 78%;
+        --ds-colour-b4: 219, 46%, 68%;
+        --ds-colour-b5: 223, 44%, 60%;
+        --ds-colour-b6: 226, 41%, 53%;
+        --ds-colour-b7: 229, 37%, 48%;
+        --ds-colour-b8: 231, 35%, 40%;
+        --ds-colour-b9: 230, 32%, 33%;
+        --ds-colour-bf: 231, 28%, 25%;
+        */
+        --base-hue-override: 230;
+        --base-hue-default: 230;
+
+        // the referred variables are defined in blade layout
+        --base-hue: var(--base-hue-override, var(--base-hue-default));
+        --base-hue-deg: calc(var(--base-hue) * 1deg);
+    }
+    body {
+        @base-colours: {
+            // key: name
+            // value: saturation, lightness
+            b0: 50%, 100%;
+            b1: 50%, 80%;
+            b2: 50%, 70%;
+            b3: 50%, 60%;
+            b4: 50%, 50%;
+            b5: 50%, 40%;
+            b6: 40%, 35%;
+            b7: 40%, 30%;
+            b8: 30%, 25%;
+            b9: 30%, 20%;
+            bf: 15%, 15%;
+          };
+        
+          each(@base-colours, {
+            --ds-colour-@{key}: var(--base-hue), @value;
+          });
+    }
+}

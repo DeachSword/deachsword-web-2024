@@ -1,0 +1,60 @@
+@import 'sinoalice/common.less';
+
+& @{SINoDIV} {
+    .lib {
+        @apply bg-cover w-full max-w-md mx-auto p-3 ps-6 pb-10 pt-6 pl-8 bg-no-repeat relative;
+
+        aspect-ratio: 776 / 947;
+        background-image: url(//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/QuestLibraryBackgroundImage.png);
+
+        pages {
+            @apply grid grid-cols-2 gap-2 max-h-full overflow-y-auto;
+
+            aspect-ratio: 776 / 947;
+
+            page {
+                @apply h-full w-full p-2 flex flex-col;
+
+                page_field {
+                    @apply w-full bg-cover block relative overflow-hidden bg-center;
+
+                    padding-top: calc((283 / 345) * 100%);
+                    background-image: url(//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/QuestPaperBackground002Image.png);
+                }
+
+                name_field {
+                    @apply w-full block bg-cover relative mt-2;
+
+                    padding-bottom: 15.75%;
+                    background-image: url(~"//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/QuestWorldTitleOnBackgroundImage.png");
+
+                    name {
+                        @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap;
+                    }
+                }
+
+                sheen {
+                    .sheen-generator(@i) when (@i > 0) {
+                        &_@{i} {
+                            @apply bg-cover p-2 absolute bg-center;
+
+                            top: 20%;
+                            left: 7.5%;
+                            height: 65%;
+                            width: 85%;
+                            background-image: url(~"//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/LibrarySheen00@{i}Image.png");
+
+                            & when (@i =6) {
+                                background-image: url(~"//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/LibrarySheen005Image.png");
+                            }
+                        }
+
+                        .sheen-generator(@i - 1);
+                    }
+
+                    .sheen-generator(9);
+                }
+            }
+        }
+    }
+}

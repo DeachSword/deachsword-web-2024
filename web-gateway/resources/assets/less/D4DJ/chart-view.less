@@ -1,0 +1,27 @@
+@border-radius-w: 12px;
+
+.chart-view {
+
+    &--chart-clear-info {
+        color: rgba(0, 0, 0, 0.6);
+        font-weight: 550;
+        border: 1px solid var(--diff);
+        border-radius: @border-radius-w;
+
+        &_lv {
+            text-align: center;
+            background-color: var(--diff);
+            border-top-left-radius: calc(@border-radius-w - 2px);
+            border-bottom-left-radius: calc(@border-radius-w - 2px);
+        }
+
+        &_rank {
+            color: rgba(255, 255, 255, 0.6);
+            text-align: center;
+        }
+
+        div:nth-of-type(odd){
+            border-right: 1px solid rgba(0, 0, 0, 0.6);
+        }
+    }
+}

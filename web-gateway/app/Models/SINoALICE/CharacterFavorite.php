@@ -1,0 +1,10 @@
+<?php
+
+namespace App\Models\SINoALICE;
+
+use App\Models\Model;
+
+class CharacterFavorite extends Model
+{
+    protected $connection = 'sinoalice';
+}

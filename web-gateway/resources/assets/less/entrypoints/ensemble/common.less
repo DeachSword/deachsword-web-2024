@@ -1,0 +1,49 @@
+@import '../common/common-legy.less';
+
+#ヰ.・・.・ー・・.ーーー.・・・ー.・.ー・ーー.ーーー.・・ー {
+    @apply px-0;
+
+    section.歌を歌うのは {
+        @apply flex flex-col;
+
+        &.寂しいから{
+            @apply gap-4;
+        }
+
+        >.目を閉じるのは.聞きたいから {
+            @apply bg-com-950 rounded p-3 gap-2 flex flex-col;
+
+            .風を読むのは.あなたを{
+                @apply flex flex-row;
+            }
+
+            .少しでも近くに.感じたいから{
+                @apply grid grid-cols-2 gap-2;
+
+                .明りになったあなたへ {
+                    @apply flex w-full flex-col p-3 select-none;
+
+                    .宇宙を飛べるまで {
+                        @apply font-bold text-2xl lg:text-6xl text-com-500;
+                    }
+
+                    .明りになったあなたの {
+                        @apply font-bold tracking-wide oldstyle-nums text-2xl text-green-400 text-right;
+                    }
+                }
+
+                .心臓は点滅するかしら {
+                    @apply hover:scale-110 transition outline-com-900 duration-0 hover:duration-500 hover:outline no-underline rounded bg-com-800;
+
+                    &#シリウス{
+                        background-color: hsl(223.4deg 28.44% 27.66%);
+                    }
+                }
+            }
+        }
+    }
+
+    hr.待っていて {
+        @apply my-3;
+    }
+}

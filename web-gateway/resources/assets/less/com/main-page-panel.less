@@ -1,0 +1,21 @@
+.main-page-panel {
+    @_top: main-page-panel;
+  
+    .default-border-radius();
+    .default-box-shadow();
+  
+    min-height: 150px;
+    padding: 30px;
+  
+    background: @ds-colour-b4;
+  
+    text-align: center;
+  
+  
+    &--full {
+      @media @desktop {
+        grid-column: 1 / span 2;
+      }
+    }
+  }
+  

@@ -1,0 +1,39 @@
+@import '../common/common-legy.less';
+
+@BLOGDIV: .DSBlog>.DSBlogFlow;
+
+.DSBlog {
+    @apply container px-0 text-com-100 mx-auto;
+
+    >.DSBlogFlow {
+        @apply flex flex-col gap-4;
+
+        >section {
+            @apply bg-com-950 rounded p-3 gap-2 flex flex-col;
+        }
+    }
+
+    h2 {
+        @apply bg-transparent border-0 p-0 text-inherit;
+    }
+
+    h4 {
+        @apply border-0 border-b-4 pb-1 border-solid border-com-200;
+    }
+
+    .jodit-wysiwyg, .jodit-status-bar {
+        @apply bg-com-950 text-com-100;
+    }
+
+    time {
+        @apply text-com-200;
+    }
+
+    ul {
+        @apply pl-4;
+    }
+}
+
+.jodit-dialog__panel {
+    @apply bg-com-950 text-com-100;
+}

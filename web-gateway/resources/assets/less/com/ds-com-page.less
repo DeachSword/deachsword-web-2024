@@ -1,0 +1,54 @@
+.ds-com-page {
+    @_default-bg: @ds-colour-c0;
+    @_default-fg: @ds-colour-c1;
+
+    align-self: center;
+    // margin-left: auto;
+    // margin-right: auto;
+    flex: none;
+
+    .default {
+        @apply text-com-50 bg-com-950;
+
+        .default-box-shadow();
+        margin-bottom: 10px;
+    }
+
+    .page-width();
+
+    @media @desktop {
+        .page-width-desktop();
+    }
+
+    &--full {
+        flex: 1 0 auto;
+    }
+
+    &--generic {
+        .default();
+        .default-gutter-v2();
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    &--generic-compact {
+        .default;
+    }
+
+    &--header {
+        .default;
+        margin-bottom: 0;
+    }
+
+    &--small {
+        @media @desktop {
+            .page-width-desktop(@gutter-small-desktop);
+        }
+    }
+
+    &--users {
+        .default();
+        background-color: hsl(var(--hsl-b3));
+        margin-bottom: 0;
+    }
+}

@@ -1,0 +1,23 @@
+
+section#SekaiNewMusics {
+    @apply grid gap-2 grid-cols-1 md:grid-cols-2 max-h-ds-full min-h-ds-half overflow-y-auto;
+    
+    & > div:first-child {
+        @apply md:col-span-2;
+    }
+}
+
+section#SekaiMusicCounts {
+    @apply grid gap-2 grid-cols-4;
+}
+
+table.SekaiMusicTable {
+    @apply table w-full whitespace-nowrap text-center border-separate border-spacing-y-1;
+}
+
+h3.SekaiSctTitle {
+    @apply sticky bg-inherit text-2xl font-bold;
+
+    top: 95px;
+    z-index: 2;
+}

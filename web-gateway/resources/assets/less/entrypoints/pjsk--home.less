@@ -1,0 +1,22 @@
+
+section#SekaiEvents {
+    @apply grid gap-6 grid-cols-2;
+    
+    >section {
+        @apply flex flex-col gap-2;
+    }
+
+    section#SekaiNowEvent {
+        @apply col-span-2;
+    }
+
+    section#SekaiPrevEvent,section#SekaiNextEvent {
+        @apply col-span-2 sm:col-span-1;
+
+        div.SekaiEventCard {
+            div.SekaiEventCards {
+                @apply max-sm:hidden;
+            }
+        }
+    }
+}

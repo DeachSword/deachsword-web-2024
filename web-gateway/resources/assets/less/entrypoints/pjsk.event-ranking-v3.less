@@ -1,0 +1,241 @@
+
+section.SekaiWorld#SekaiEventTitle {
+    @apply text-center bg-cover bg-center bg-blend-overlay;
+
+    background-image: var(--sekai-screen-bg);
+    
+    >h1 {
+        @apply text-3xl font-bold tracking-tight text-white sm:text-4xl;
+    }
+
+    >img {
+        &.SekaiSetting\:cover {
+            @apply mx-auto my-4 max-w-40 sm:max-w-60 md:max-w-80 lg:max-w-[40%];
+        }
+    }
+
+    >.SekaiEventType {
+        @apply w-full max-w-xs rounded-3xl rounded-b-none bg-gray-600 text-orange-400 font-bold text-sm mx-auto -mb-4;
+    }
+
+    >.SekaiEventTime {
+        @apply w-full max-w-md flex-auto overflow-hidden rounded-3xl bg-gray-600 text-white font-bold text-sm leading-6 mx-auto;
+    }
+
+    >.SekaiEventTeams {
+        @apply grid grid-cols-2 mt-4;
+
+        >.SekaiEventTeam {
+            @apply rounded-full p-4 relative bg-clip-border bg-teal-600 border-4 border-violet-300 mx-auto;
+
+            >img {
+                &.SekaiSetting\:icon {
+                    @apply max-h-32;
+                }
+            }
+
+            >.SekaiEventTeamInfo {
+                @apply absolute bottom-0 left-0 w-full rounded-full bg-teal-800 font-bold text-base ring-1;
+
+                >span {
+                    &.SekaiSetting\:main {
+                        @apply text-orange-400;
+                    }
+                    &.SekaiSetting\:muted {
+                        @apply text-white;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+section.SekaiWorld#SekaiEventWorldBloom {
+
+    >div.SekaiRankingChapters {
+        @apply flex gap-1 w-full max-w-5xl mx-auto;
+        
+        div.SekaiChapterCharacter {
+            @apply flex flex-col gap-1 text-center opacity-70 p-2 border border-com-400 rounded;
+
+            &:hover {
+                @apply opacity-100;
+    
+                .SekaiChapterCover img {
+                    @apply scale-125;
+                }
+            }
+
+            &.SekaiSetting\:actived { 
+                @apply bg-com-400/25;
+            }
+
+            .SekaiChapterTitle {
+                @apply text-xl;
+            }
+
+            .SekaiChapterCover img {
+                @apply scale-75 duration-300;
+
+                transform-origin: center;
+                -o-object-fit: cover;
+                object-fit: cover;
+            }
+
+            .SekaiCharacterName {
+                @apply text-lg;
+            }
+        }
+    }
+
+    >div.SekaiWorldBloomProgress {
+        @apply inline-flex w-full z-0 relative bg-com-400/25 rounded h-full min-h-8;
+
+        >.SekaiWorldBloomProgress__subs {
+            @apply inline z-0 relative text-center;
+
+            width: var(--sekai-wb-progress);
+            background-color: var(--sekai-wb-progress-color, hsla(var(--ds-colour-b4), 0.25));
+
+            >img {
+                @apply absolute w-6 max-w-16 p-0;  
+
+                top: -50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                opacity: .8;
+            }
+
+            >div {
+                @apply hidden md:block;
+
+                &.SekaiSetting\:main { 
+                    @apply flex md:hidden h-full items-center justify-center;
+                }
+            }
+        }
+
+        >:first-child {
+            @apply rounded-s;
+        }
+
+        >:last-child {
+            @apply rounded-e;
+        }
+    }
+
+    >table.SekaiTable {
+        .SekaiWorldBloomChrIcon {
+            @apply w-6 max-w-16 p-0;
+        }
+
+        .SekaiWorldBloomProgress {
+            @apply w-full z-0 relative;
+
+            &::before{
+                @apply bg-com-400/25 absolute left-0 top-0 rounded h-full;
+
+                content: '';
+                width: var(--sekai-wb-progress);
+                transition: width 3s ease;
+                z-index: -1;
+                will-change: transform;
+            }
+        }
+    }
+}
+
+section.SekaiWorld#SekaiEventUnitRankings {
+    >table.SekaiTable {
+        .SekaiUnitEventBanner {
+            @apply w-36 p-0 -ml-2;
+        }
+
+        .SekaiUnitEventProgress {
+            @apply w-full z-0 relative;
+
+            &::before{
+                @apply bg-com-400/25 absolute left-0 top-0 rounded h-full;
+
+                content: '';
+                width: var(--sekai-ue-progress);
+                transition: width 3s ease;
+                z-index: -1;
+                will-change: transform;
+            }
+        }
+    }
+}
+
+section.SekaiWorld#SekaiEventRankings {
+    @apply bg-sky-900 rounded-lg px-2 md:!px-6 py-8 shadow-xl;
+
+    div.SekaiRankingTable {
+        >.SekaiSetting\:header {
+            @apply bg-slate-900 ring-1 ring-white/10 shadow-lg p-6 rounded-t-lg text-end;
+
+            >.SekaiSetting\:name-for {
+                @apply inline-block;
+
+                >.SekaiSetting\:placeholder {
+                    @apply text-sm font-medium text-slate-200;
+                }
+
+                >.SekaiSetting\:name {
+                    @apply border-slate-200 placeholder-slate-400 contrast-more:border-slate-400 contrast-more:placeholder-slate-500 rounded-lg text-slate-900 px-1;
+                }
+            }
+
+            >.SekaiSetting\:hint{
+                @apply text-xs;
+            }
+        }
+
+        >.SekaiSetting\:caption {
+            @apply bg-blue-900 border-b-2 border-b-stone-500;
+
+            
+            >.SekaiSetting\:ranks{
+                @apply grid gap-0 h-full grid-rows-1;
+
+                >.SekaiSetting\:rank-profle{
+                    @apply flex-1 my-auto;
+                }
+
+                >.SekaiSetting\:rank-point{
+                    @apply flex-1 mb-3 mx-auto text-center;
+                }
+            }
+        }
+
+        >.SekaiSetting\:body {
+            @apply grid grid-cols-1 lg:grid-cols-2;
+
+            >.SekaiSetting\:body-cell {
+                @apply flex-1 bg-sky-700 h-full;
+
+                &--border {
+                    &.SekaiSetting\:last {
+                        @apply lg:border-b-2 border-b-stone-500;
+                    }
+                    &:not(.SekaiSetting\:last) {
+                        @apply border-b-2 border-b-stone-500;
+                    }
+                }
+
+                >.SekaiSetting\:ranks{
+                    @apply grid gap-0 h-full grid-rows-1;
+    
+                    >.SekaiSetting\:rank-profle{
+                        @apply flex-1 my-auto;
+                    }
+    
+                    >.SekaiSetting\:rank-point{
+                        @apply flex-1 mb-3 mx-auto text-center;
+                    }
+                }
+            }
+        }
+    }
+}

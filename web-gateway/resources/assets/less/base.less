@@ -1,0 +1,36 @@
+@layer base {
+    a {
+        .link-default();
+        outline-style: none;
+        &:link, &:visited, &:hover, &:active { outline-style: none; }
+
+        text-decoration: none;
+        &:hover { text-decoration: underline; }
+
+        transition: color 80ms linear;
+    }
+
+    img {
+        @apply max-w-none;
+    }
+
+    h1 {
+        @apply text-3xl font-normal;
+    }
+
+    h2 {
+        @apply text-2xl font-normal;
+    }
+
+    h3 {
+        @apply text-xl font-normal;
+    }
+
+    h1,
+    h3,
+    h4,
+    h5,
+    h6 {
+        @apply text-com-50;
+    }
+}

@@ -1,0 +1,23 @@
+.play-button {
+    --icon: "\f04b";
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    display: inline-block;
+    font-style: normal;
+    font-variant: normal;
+    text-rendering: auto;
+    line-height: 1;
+    font-family: "Font Awesome\ 5 Free";
+    font-weight: 900;
+    flex: none;
+    position: relative;
+
+    [data-audio-state="loading"] &,
+    [data-audio-state="playing"] & {
+        --icon: "\f04c";
+    }
+
+    &::before {
+        content: var(--icon);
+    }
+}

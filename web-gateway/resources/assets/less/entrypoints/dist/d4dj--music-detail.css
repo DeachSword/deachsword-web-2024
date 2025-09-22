@@ -1,0 +1,28 @@
+.D4DJ > .D4FLOW .D4YT {
+  @apply flex flex-col gap-4;
+}
+.D4DJ > .D4FLOW .D4YT > .D4LIST {
+  @apply grid items-center mx-4 px-2 rounded border divide-y border-com-800 divide-com-900;
+}
+.D4DJ > .D4FLOW .D4YT > .D4LIST > .D4COL {
+  @apply grid grid-cols-5 items-center py-2;
+}
+.D4DJ > .D4FLOW .D4YT > .D4LIST > .D4COL > .D4DIFF {
+  @apply col-span-2;
+}
+.D4DJ > .D4FLOW .D4YT > .D4LIST > .D4COL > .D4LINK {
+  @apply col-span-3 mx-auto inline-block rounded px-6 py-2 text-xs font-medium uppercase leading-normal text-com-100 transition duration-150 ease-in-out focus:shadow-lg focus:outline-none focus:ring-0 active:shadow-lg;
+  background-color: #ff0000;
+}
+.D4DJ > .D4FLOW .D4YT > .D4NODATA {
+  @apply bg-com-700/50 rounded text-com-200 p-2;
+}
+.D4DJ > .D4FLOW .D4MusicClearCount > .D4LIST {
+  @apply grid items-center gap-2;
+}
+.D4DJ > .D4FLOW .D4MusicClearCount > .D4LIST > div {
+  @apply px-5 py-2 lg: px-10 lg:py-5 rounded border border-com-800;
+}
+.D4DJ > .D4FLOW .D4MusicClearCount > .D4LIST > div .D4Title {
+  @apply max-w-max pb-1 text-base mb-3;
+}

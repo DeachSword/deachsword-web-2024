@@ -1,0 +1,28 @@
+.legy-cover {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 45px;
+    height: 30px;
+    border-radius: var(--border-radius,6px);
+    background-image: ~"url(\"/web/img/apple/404.webp\")";
+    background-size: auto auto;
+    background-position: 50%;
+    background-size: cover;
+    vertical-align: middle;
+    flex: none;
+}
+
+.legy-cover:before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    content: "";
+    border-radius: inherit;
+    background-image: var(--bg);
+    background-position: 50%;
+    background-size: cover;
+}

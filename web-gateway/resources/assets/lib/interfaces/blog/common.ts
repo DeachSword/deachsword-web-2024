@@ -1,0 +1,4 @@
+
+interface BlogExtCommon extends Common {
+
+}

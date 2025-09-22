@@ -1,0 +1,32 @@
+
+.SekaiMusicCard {
+    @apply relative flex flex-col break-words border border-com-500/60 bg-com-800 rounded w-full;
+
+    .SekaiTitle {
+        @apply w-full p-2 flex justify-between border-b border-com-500/40 gap-2;
+    }
+
+    .SekaiCardBody {
+        @apply flex flex-row justify-between lg:flex-wrap flex-grow;
+
+        .SekaiCover {
+            @apply flex justify-center md:justify-start m-auto;
+        }
+
+        .SekaiInfo {
+            @apply flex flex-col gap-1 p-2 text-sm flex-grow xl:w-full;
+
+            .SekaiArts {
+                @apply grid grid-cols-2 gap-1 text-com-100/60 justify-items-end mb-auto;
+            }
+
+            .SekaiTags, .SekaiDiffs, .SekaiRCTime {
+                @apply flex flex-row gap-1 w-full justify-end flex-wrap;
+
+                &__Group {
+                    @apply flex flex-row gap-1 w-full justify-end;
+                }
+            }
+        }
+    }
+}

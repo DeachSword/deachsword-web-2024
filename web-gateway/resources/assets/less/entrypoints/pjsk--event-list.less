@@ -1,0 +1,21 @@
+
+.SekaiList {
+    @apply grid gap-2 grid-cols-2 lg:grid-cols-3 xl:grid-cols-4;
+}
+
+section#EventOverSctV2 {
+    div#EventByYearGroup {
+        @apply grid md:flex;
+
+        @media (max-width: 768px) {
+            >.btn-group:is(:first-child)>.btn {
+                border-top-right-radius: .25rem;
+                border-bottom-left-radius: 0;
+            }
+            >.btn-group:is(:last-child)>.btn {
+                border-top-right-radius: 0;
+                border-bottom-left-radius: .25rem;
+            }
+        }
+    }
+}

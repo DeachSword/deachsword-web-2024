@@ -1,0 +1,56 @@
+table.SekaiTable {
+    @apply w-full whitespace-nowrap text-center border-spacing-y-1 border-separate relative;
+
+    thead, tbody {
+        @apply relative;
+    }
+
+    thead > tr > th {
+        @apply font-normal text-com-100 px-2 py-2 text-center;
+
+        &.SekaiSetting\:ts {
+            @apply text-left;
+        }
+
+        &.SekaiSetting\:main {
+            @apply w-full;
+        }
+    }
+
+    tbody > tr {
+        @apply bg-com-800/75 rounded hover:bg-com-500/50 relative;
+        
+        > td, > th {
+            @apply px-2;
+
+            &.SekaiSetting\:ts {
+                @apply text-left;
+            }
+
+            &.SekaiSetting\:main {
+                @apply w-full;
+            }
+
+            &.SekaiSetting\:hidden {
+                each({
+                    max-sm: ''; 
+                    max-md: '';
+                    max-lg: '';
+                    max-xl: '';
+                }, {
+                  &\:@{key} {
+                    @apply @key:hidden;
+                  }
+                });
+            }
+            
+            &:first-child {
+                @apply rounded-l;
+              }
+          
+            &:last-child {
+                @apply rounded-r;
+            }
+        }
+    }
+}

@@ -1,0 +1,106 @@
+@import 'sinoalice/common.less';
+
+& @{SINoDIV}>* {
+    .chapter_group {
+        .base_chapter_group() {
+            @apply grid gap-x-3 gap-y-0;
+
+            grid-template-columns: repeat(var(--area-group-count), minmax(0, 1fr));
+        }
+
+        &_scroller {
+            grid-column: span var(--area-group-count)/span var(--area-group-count);
+            overflow-x: auto;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+
+            /* Hide scrollbar for IE, Edge and Firefox */
+            & {
+                -ms-overflow-style: none;
+                /* IE and Edge */
+                scrollbar-width: none;
+                /* Firefox */
+            }
+        }
+
+        &_scroll {
+            @apply w-full;
+            .base_chapter_group();
+
+            min-width: calc(var(--area-group-count) * 8.5rem);
+        }
+
+        .base_chapter_group();
+
+        &_scroll>root_line,
+        >root_line {
+            @apply h-8;
+
+            .root_line_img() {
+                background-image: url(//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/QuestRootLine002Image.png);
+                background-size: initial;
+                background-repeat: repeat-y;
+                background-position-x: center;
+            }
+
+
+            &_header {
+                @apply h-6;
+
+                .root_line_img();
+            }
+
+            .root_line_img();
+        }
+
+        &_scroll>.chapter,
+        >.chapter {
+            @apply w-full bg-cover bg-center text-center py-2 -my-1 text-zinc-950 font-bold;
+
+            grid-column: span var(--area-group-col-start)/span var(--area-group-col-end);
+            border-image-slice: 5 25 fill;
+            border-style: solid;
+            border-width: 0 1rem;
+            border-image-source: url(//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/QuestChapter002Button.png);
+            border-image-repeat: stretch;
+            z-index: 1;
+
+            &:last-child {
+                @apply mx-4 w-auto mb-0;
+            }
+        }
+
+        &_scroll>root_tree {
+            @apply w-full relative -mb-1;
+
+            padding-bottom: 100%;
+
+            >frame_bg {
+                @apply w-full h-full bg-cover absolute bg-clip-content bg-no-repeat;
+
+                padding: 13% 4% 1% 4%;
+                background-image: url(//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/QuestCharaBackgroundImage.png);
+            }
+
+            >chara_frame {
+                @apply w-full bg-cover text-center py-2 absolute h-full;
+
+                border-image-slice: 85% 15% 10% 15%;
+                border-style: solid;
+                border-width: 2rem 1rem 1rem 1rem;
+                border-image-source: url(//yinmo.deachsword.com/db/sinoalice/en/images/ab/_/QuestCharaFrameImage.png);
+                z-index: 1;
+                right: 0;
+                top: 0;
+            }
+
+            >chara {
+                @apply w-full bg-cover absolute h-full bg-clip-content bg-origin-content rounded;
+
+                padding: 10% 0% 0%;
+            }
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./resources/assets/lib",
+    "experimentalDecorators": true,
+    "jsx": "react",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "es2020"
+    ],
+    "module": "es2020",
+    "moduleResolution": "node",
+    "noImplicitAny": true,
+    "noUnusedLocals": true,
+    "sourceMap": true,
+    "strictNullChecks": true,
+    "strictPropertyInitialization": true,
+    "target": "es2015",
+    "useDefineForClassFields": true,
+    "allowSyntheticDefaultImports": true,
+    "paths": {
+      "crypto": [
+        "node_modules/crypto-js"
+      ],
+      "three/addons/": [
+        "node_modules/three/examples/jsm/"
+      ],
+    }
+  },
+  "include": [
+    "resources/assets/lib"
+  ]
+}

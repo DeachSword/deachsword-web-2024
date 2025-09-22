@@ -1,0 +1,16 @@
+
+@SekaiEventBannerWidth: 488px;
+
+.SekaiEventCard {
+    @apply relative flex flex-col break-words border border-com-500/60 bg-com-800 rounded;
+
+    .SekaiBanner {
+        @apply w-full mx-auto;
+
+        max-width: @SekaiEventBannerWidth;
+    }
+
+    .SekaiEventCards {
+        @apply flex flex-row justify-center;
+    }
+}
